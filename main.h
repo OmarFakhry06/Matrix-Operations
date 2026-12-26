@@ -28,19 +28,19 @@ class Matrix{
             m=m2;
             Mat.resize(n,vector<complex<float>>(m,0));
         }
-        void Throw_ERROR(){
+        void Throw_ERROR() const{
             cout<<"ERROR!!\n";
         }
         void Matrix_Parsing(string s);
-        void Matrix_Printing();
-        bool Square_Matrix();
-        complex<float> Determinant();
-        Matrix Plus(const Matrix &other);
-        Matrix Multiply(const Matrix &other);
-        Matrix Power(int exponent);
-        Matrix Transpose();
-        Matrix Inverse();
-        Matrix Division(const Matrix &other);
+        void Matrix_Printing() const;
+        bool Square_Matrix() const;
+        complex<float> Determinant() const;
+        Matrix Plus(const Matrix &other) const;
+        Matrix Multiply(const Matrix &other) const;
+        Matrix Power(int exponent) const ;
+        Matrix Transpose() const;
+        Matrix Inverse() const;
+        Matrix Division(const Matrix &other) const;
 };
 
 #endif
