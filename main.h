@@ -29,7 +29,7 @@ class Matrix{
             Mat.resize(n,vector<complex<float>>(m,0));
         }
         void Throw_ERROR() const{
-            cout<<"ERROR!!\n";
+            throw invalid_argument("ERROR");
         }
         void Matrix_Parsing(string s);
         void Matrix_Printing() const;

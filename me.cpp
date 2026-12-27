@@ -86,7 +86,7 @@ void Matrix::Matrix_Parsing(string s){
     return;
 }
 
-void Matrix::Matrix_Printing(){
+void Matrix::Matrix_Printing() const{
     cout<<'[';
     for(int i=0;i<n;i++){
         for(int j=0;j<m;j++){
@@ -104,10 +104,6 @@ void Matrix::Matrix_Printing(){
     cout<<']';
 }
 
-bool Matrix::Square_Matrix(){
-    if(n==m)return 1;
-    return 0;
-}
 
 int main(){
     Matrix mat;
