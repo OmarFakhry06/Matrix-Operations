@@ -13,10 +13,6 @@
 
 using namespace std;
 
-void Throw_ERROR(){
-    throw invalid_argument("ERROR");
-}
-
 
 class Matrix{
     private:
@@ -48,6 +44,10 @@ class Matrix{
         Matrix Division(const Matrix &other) const;
         Matrix Identity(int n) const;
 };
+
+void Throw_ERROR(){
+    throw invalid_argument("ERROR");
+}
 
 void try_parse_float(const string& text, float& value)
 {
