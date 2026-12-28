@@ -9,6 +9,7 @@
 #include <sstream> 
 #include <algorithm>
 #include <tuple>
+#include <stdexcept>
 
 using namespace std;
 

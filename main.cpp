@@ -61,17 +61,17 @@ void Matrix::Matrix_Parsing(string s){
 
 void Matrix::Matrix_Printing() const{
 
-    cout<<'['<<'\n';
+    cout<<'[';
 
     for(int i=0;i<n;i++){
         for(int j=0;j<m;j++){
 
             Print_Complex_Number(Mat[i][j]);
-            if(j!=m-1)cout<<"    ";
+            if(j!=m-1)cout<<" ";
         }
-        if(i!=n-1)cout<<'\n';
+        if(i!=n-1)cout<<';';
     }
-    cout<<'\n'<<']';
+    cout<<']';
 }
 
 Matrix Matrix::Plus(const Matrix &other) const{
